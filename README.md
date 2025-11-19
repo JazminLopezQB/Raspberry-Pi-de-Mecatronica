@@ -6,7 +6,7 @@
 - **Contraseña**: generalsavio
 - **ip en Mecatrónica**: 192.168.3.11
 
-> Para conectarse mediante ssh en terminal escribir `ssh pi@92.168.3.11`, ingresar la contraseña y `yes` en caso de que pregunte que hacer.
+> Para conectarse mediante ssh en terminal escribir `ssh pi@192.168.3.11`, ingresar la contraseña y `yes` en caso de que pregunte que hacer.
 ---
 ### Colaboradores
 
