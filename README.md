@@ -10,10 +10,10 @@
 ---
 ### Colaboradores
 
-| Modificar Código de Reconocimiento Facial| Ajustar Base de Datos |
-| --- | --- |
-|[Thiago Marino](https://github.com/ThiagoHMarino)| [Matias Tassi](https://github.com/mmtassi) |
-|[Carolina Ladislao](https://github.com/carolinaladislao) | [Jonathan Miños](https://github.com/JONAMI04) |
+|Configurar ESP Cam | Modificar Código de Reconocimiento Facial| Ajustar Base de Datos |
+| --- | --- | --- |
+|[Luciana Galvan](https://github.com/LucianaGalvan)|[Thiago Marino](https://github.com/ThiagoHMarino)| [Matias Tassi](https://github.com/mmtassi) |
+|[Agostina Lopez](https://github.com/Eceam5)|[Carolina Ladislao](https://github.com/carolinaladislao) | [Jonathan Miños](https://github.com/JONAMI04) |
 
 ---
 ### Tareas Pendientes
