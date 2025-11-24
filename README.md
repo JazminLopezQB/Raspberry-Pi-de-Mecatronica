@@ -20,9 +20,9 @@
 
 - [x] Crear replica del sistema para pruebas: Conectar una Raspberry Pi, la Esp-cam y un relé además de los componentes necesarios.
 - [x] Configurar la Esp-cam: Cargar a la ESP el código necesario para la cámara y asegurar su funcionamiento.
-- [ ] Ajustar la base de datos `acceso-lab.sql': Agregarle una tabla que almacene las codificaciones de los rostros admitidos en el laboratorio, pudiendo tener una persona de una a varias (Se pueden tomar varias fotos de una misma persona para ampliar la presición) 
+- [x] Ajustar la base de datos `acceso-lab.sql': Agregarle una tabla que almacene las codificaciones de los rostros admitidos en el laboratorio, pudiendo tener una persona de una a varias (Se pueden tomar varias fotos de una misma persona para ampliar la presición)
 - [ ] Configurar procesos paralelos: Modificar 'acceso.py' para que el sistema del reconocimiento de rostro se ejecute en paralelo al sistema de las tarjetas.
-- [ ] Ajustar el código de [Face_reconition_with_espcam](https://github.com/bouwazradhia/Face_reconition_with_espcam) para que compare los rostros detectados con las codificaciones de la base de datos y envié una señal a 'acceso.py' en caso de encontrar una coincidencia (permitiendo abrir la puerta)
+- [x] Ajustar el código de [Face_reconition_with_espcam](https://github.com/bouwazradhia/Face_reconition_with_espcam) para que compare los rostros detectados con las codificaciones de la base de datos y envié una señal a 'acceso.py' en caso de encontrar una coincidencia (permitiendo abrir la puerta)
 - [ ] Realizar el Informe: Elaborar el informe final con imágenes y detalles del proceso.
 
 ---
