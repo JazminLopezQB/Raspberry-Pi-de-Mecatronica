@@ -386,9 +386,9 @@ def loop_tarjetas():
             serialPort.reset_input_buffer()
 
 
-# -------------------------------------------------------------------
-# FUNCIÓN PRINCIPAL: coordina todo y lanza los hilos en paralelo
-# -------------------------------------------------------------------
+# FUNCIÓN PRINCIPAL: coordina t
+# odo y lanza los hilos en paralelo
+
 def main():
     # FLUSH SERIAL I/O BUFFER
     serialPort.reset_input_buffer()
